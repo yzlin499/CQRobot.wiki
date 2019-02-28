@@ -16,3 +16,5 @@ static String getAtCQCode(String qqID) {
 }
 ```
 酷Q码的具体使用请参考
+[酷Q码官方文档](https://d.cqp.me/Pro/CQ%E7%A0%81)\
+[HttpAPI酷Q码文档](https://cqhttp.cc/docs/4.7/#/CQCode)
